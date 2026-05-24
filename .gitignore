@@ -8,3 +8,19 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+# env
+.env
+
+# others
+data/*
+!data/.gitkeep
+
+state.json
+main_profile
+
+
+node_modules/
+
+output.json

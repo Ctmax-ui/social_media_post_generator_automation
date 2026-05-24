@@ -1,0 +1,61 @@
+
+https://chatgpt.com/backend-api/f/conversation
+Request Method
+POST
+Status Code
+200 OK
+Remote Address
+172.64.155.209:443
+Referrer Policy
+strict-origin-when-cross-origin
+
+
+{"action":"next","messages":[{"id":"f76f5540-eb92-4da5-96ad-42cb7fccb7d1","author":{"role":"user"},"create_time":1778250393.469,"content":{"content_type":"text","parts":["hi tell me an 10 line essay"]},"metadata":{"__internal":{"search_settings":{}}}}],"conversation_id":"69fb0a87-33c4-8321-8c9f-76b495508b52","parent_message_id":"e3354ea5-b9e2-431a-ae1d-5ef7510db9b8","model":"auto","client_prepare_state":"success","timezone_offset_min":-330,"timezone":"Asia/Calcutta","conversation_mode":{"kind":"primary_assistant"},"system_hints":[],"supports_buffering":true,"supported_encodings":["v1"],"client_contextual_info":{"is_dark_mode":true,"time_since_loaded":306,"page_height":607,"page_width":822,"pixel_ratio":1,"screen_height":768,"screen_width":1366,"app_name":"chatgpt.com"},"paragen_cot_summary_display_override":"allow","force_parallel_switch":"auto"}
+
+
+
+
+
+
+event: delta_encoding
+data: "v1"
+
+data: {"type": "resume_conversation_token", "kind": "topic", "token": "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb25kdWl0X3V1aWQiOiIzYzdkMjYwNzExZTU0MTkxYjI1ZDVmNzljMTY2ZGU1NCIsImNvbmR1aXRfbG9jYXRpb24iOiIxMC4xMjguMTc2LjExOjgzMDEiLCJjbHVzdGVyIjoidW5pZmllZC0xMjQiLCJpYXQiOjE3NzgyNTAzOTQsImV4cCI6MTc3ODI1NzU5NCwidHVybl90b3BpY19pZCI6ImNvbnZlcnNhdGlvbi10dXJuLThmOTZiN2M5LTVmZjMtNGQxZS04YTYxLTE3MDQ3MWRhZGFiMiJ9.yyJmogURhm-qvtIVnLUCzJ6Cw_vxATFTz5cjRbmT9-A8UOf2h7ohpUgjXtjzoLwTdmS77TWJAnhroI43FGn8Dg", "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52"}
+
+data: {"type": "input_message", "input_message": {"id": "f76f5540-eb92-4da5-96ad-42cb7fccb7d1", "author": {"role": "user", "name": null, "metadata": {}}, "create_time": 1778250393.469, "update_time": null, "content": {"content_type": "text", "parts": ["hi tell me an 10 line essay"]}, "status": "finished_successfully", "end_turn": null, "weight": 1.0, "metadata": {"__internal": {"search_settings": {}}, "request_id": "ac53e64a-d4cc-412d-86fd-9781494acd75", "message_source": null, "turn_exchange_id": "8f96b7c9-5ff3-4d1e-8a61-170471dadab2", "turn_trace_id": "ff54dc21-b629-4be0-affa-417541a1780c", "useragent": {"client_type": "web", "is_mobile": false, "is_mobile_app": false, "is_desktop_app": false, "is_native_app": false, "is_native_app_apple": false, "is_mobile_app_ios": false, "is_desktop_app_macos": false, "is_aura_app_macos": false, "is_aura_web": false, "is_sora_ios": false, "is_agora_ios": false, "is_agora_android": false, "is_desktop_app_windows": false, "is_electron_app": false, "is_mobile_app_android": false, "is_mobile_web": false, "is_mobile_web_ios": false, "is_mobile_web_android": false, "is_ios": false, "is_android": false, "is_macos": false, "is_windows": true, "is_linux": false, "is_chatgpt_client": false, "is_moshi_client": false, "is_sora_client": false, "is_agora_client": false, "is_browserbased_app": true, "is_chatgpt_api": false, "is_slack": false, "is_chatkit_web": false, "is_chatkit_synthetic": false, "is_kakao_talk": false, "is_codex_desktop": false, "is_offline_caching": false, "app_version": null, "build_number": null, "user_agent": "mozilla/5.0 (windows nt 10.0; win64; x64) applewebkit/537.36 (khtml, like gecko) chrome/147.0.0.0 safari/537.36", "app_environment": null, "os_version": null, "device_model": null, "user_client_type": "desktop_web"}, "paragen_stream_type": "default", "resolved_model_slug": "gpt-5-3-mini", "parent_id": "e3354ea5-b9e2-431a-ae1d-5ef7510db9b8"}, "recipient": "all", "channel": null}, "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52"}
+
+event: delta
+data: {"p": "", "o": "add", "v": {"message": {"id": "d096abf9-0671-407b-83fd-61e57ff48eed", "author": {"role": "assistant", "name": null, "metadata": {}}, "create_time": 1778250393.881428, "update_time": null, "content": {"content_type": "text", "parts": [""]}, "status": "in_progress", "end_turn": null, "weight": 1.0, "metadata": {"citations": [], "content_references": [], "story_events": [], "resolved_model_slug": "gpt-5-3-mini", "request_id": "ac53e64a-d4cc-412d-86fd-9781494acd75", "message_type": "next", "turn_exchange_id": "8f96b7c9-5ff3-4d1e-8a61-170471dadab2", "model_slug": "gpt-5-3-mini", "default_model_slug": "auto", "model_adjustments": ["auto:smaller_model:reached_message_cap"], "parent_id": "f76f5540-eb92-4da5-96ad-42cb7fccb7d1", "model_switcher_deny": []}, "recipient": "all", "channel": "final"}, "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52", "error": null, "error_code": null}, "c": 0}    
+
+data: {"type": "message_marker", "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52", "message_id": "d096abf9-0671-407b-83fd-61e57ff48eed", "marker": "user_visible_token", "event": "first"}
+
+data: {"type": "message_marker", "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52", "message_id": "d096abf9-0671-407b-83fd-61e57ff48eed", "marker": "final_channel_token", "event": "first"}
+
+event: delta
+data: {"p": "/message/content/parts/0", "o": "append", "v": "Sure \u2014 here\u2019s a simple "}      
+
+event: delta
+data: {"v": "10-line essay:\n\nLife is"}      
+
+event: delta
+data: {"v": " a journey filled with learning and experiences.  \nEvery day gives us new opportunities to grow and improve.  \nHard work and dedication help"} 
+
+event: delta
+data: {"v": " us achieve our goals.  \nFailures are important because they teach us valuable lessons.  \nHonesty and kindness make a person truly respected.  \nEducation plays a key role in shaping our future"}    
+
+event: delta
+data: {"v": ".  \nWe should always respect our parents and teachers.  \nGood habits lead to a healthy and successful life.  \nHelping"}       
+
+event: delta
+data: {"p": "", "o": "patch", "v": [{"p": "/message/content/parts/0", "o": "append", "v": " others brings happiness and satisfaction.  \nWe should always stay positive and never give up."}, {"p": "/message/status", "o": "replace", "v": "finished_successfully"}, {"p": "/message/end_turn", "o": "replace", "v": true}, {"p": "/message/metadata", "o": "append", "v": {"finish_details": {"type": "stop", "stop_tokens": [200002]}, "can_save": true, "is_complete": true, "search_result_groups": []}}]}       
+
+data: {"type": "message_marker", "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52", "message_id": "d096abf9-0671-407b-83fd-61e57ff48eed", "marker": "last_token", "event": "last"}
+
+data: {"type": "server_ste_metadata", "metadata": {"conduit_prewarmed": false, "plan_type": "free", "plan_type_bucket": "free", "user_agent": "web_desktop", "service": null, "tool_name": null, "tool_invoked": false, "fast_convo": true, "warmup_state": "rewarm", "is_first_turn": false, "cluster_region": "westus3", "model_slug": "gpt-5-3-mini", "region": null, "is_multimodal": null, "did_auto_switch_to_reasoning": false, "auto_switcher_race_winner": null, "is_autoswitcher_enabled": false, "is_search": null, "did_prompt_contain_image": false, "search_tool_call_count": null, "search_tool_query_types": null, "message_id": "d096abf9-0671-407b-83fd-61e57ff48eed", "request_id": "ac53e64a-d4cc-412d-86fd-9781494acd75", "turn_exchange_id": "8f96b7c9-5ff3-4d1e-8a61-170471dadab2", "turn_trace_id": "ff54dc21-b629-4be0-affa-417541a1780c", "a32e6ebcb": 1, "resume_with_websockets": true, "low_turn_topic_ttl": false, "streaming_async_status": false, "replace_stream_status": true, "temporal_conversation_turn": false, "pro_mode_turn_topic_streaming": true, "turn_use_case": "text", "turn_mode": "default"}, "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52"}
+
+data: {"type": "message_stream_complete", "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52"}
+
+data: {"type": "conversation_detail_metadata", "banner_info": null, "blocked_features": [{"name": "file_upload", "resets_after": "2026-05-08T16:25:48.420087+00:00", "resets_after_text": "in 2 hours", "limit": null, "description": "Attachments aren\u2019t available with this model. Please try again after your GPT-5.5 limit resets after 9:55\u202fPM.", "title": null, "block_reason": null, "call_to_action": ["get_plus"], "icon_image_url": null}], "model_limits": [], "limits_progress": [{"feature_name": "deep_research", "remaining": 5, "reset_after": "2026-06-07T14:26:34.443565+00:00"}, {"feature_name": "file_upload", "remaining": 6, "reset_after": "2026-05-09T14:26:34.443581+00:00"}, {"feature_name": "paste_text_to_file", "remaining": 3, "reset_after": "2026-05-09T14:26:34.443587+00:00"}, {"feature_name": "image_gen", "remaining": 10, "reset_after": "2026-05-09T14:26:34.443592+00:00"}], "default_model_slug": "auto", "atlas_mode_enabled": null, "conversation_id": "69fb0a87-33c4-8321-8c9f-76b495508b52"}
+
+data: [DONE]
+
